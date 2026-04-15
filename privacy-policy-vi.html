@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chinh sach bao mat PickPic</title>
+    <meta name="description" content="PickPic chi xu ly anh ban chon tren thiet bi cua ban de xem truoc, xuat anh, luu vao Anh hoac chia se qua he thong.">
+    <style>
+:root {
+  color-scheme: light;
+  --bg: #f4f7fb;
+  --card: rgba(255, 255, 255, 0.88);
+  --text: #17324d;
+  --muted: #5b7088;
+  --accent: #2d78ff;
+  --border: rgba(27, 62, 106, 0.14);
+  --shadow: 0 24px 60px rgba(20, 44, 74, 0.12);
+  --radius: 24px;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(45, 120, 255, 0.18), transparent 38%),
+    radial-gradient(circle at top right, rgba(36, 185, 151, 0.16), transparent 32%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+.shell {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 40px 20px 72px;
+}
+
+.hero, .card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.hero {
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(45, 120, 255, 0.1);
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(30px, 5vw, 44px);
+  line-height: 1.12;
+}
+
+.meta, .nav, .footer {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.nav a, .contact-link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  gap: 18px;
+}
+
+.card {
+  padding: 24px;
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 21px;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 14px 0 0;
+  padding-inline-start: 20px;
+}
+
+li + li {
+  margin-top: 10px;
+}
+
+.footer {
+  margin-top: 18px;
+}
+
+@media (max-width: 640px) {
+  .shell {
+    padding-top: 24px;
+  }
+
+  .hero, .card {
+    border-radius: 20px;
+  }
+}
+
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="brand">PickPic</div>
+        <h1>Chinh sach bao mat PickPic</h1>
+        <p class="meta">Cap nhat: 2026-04-15</p>
+        <div class="nav">
+          <a href="tech-support-vi.html">Ho tro ky thuat</a>
+          <a class="contact-link" href="mailto:support@geeker.net.cn">support@geeker.net.cn</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Chinh sach bao mat PickPic</h2>
+          <p>PickPic chi xu ly anh ban chon tren thiet bi cua ban de xem truoc, xuat anh, luu vao Anh hoac chia se qua he thong.</p>
+          <ul>
+            <li>Ung dung khong yeu cau tai khoan va khong tai anh cua ban len may chu cua nha phat trien.</li>
+                <li>Ung dung khong dung SDK theo doi quang cao va khong theo doi lien ung dung.</li>
+                <li>Neu ban luu vao Anh, viec ghi du lieu duoc iOS quan ly bang quyen truy cap anh.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Ho tro ky thuat</h2>
+          <p><a class="contact-link" href="mailto:support@geeker.net.cn">support@geeker.net.cn</a></p>
+        </article>
+      </section>
+
+      <p class="footer">PickPic</p>
+    </main>
+  </body>
+</html>
